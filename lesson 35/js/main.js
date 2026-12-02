@@ -24,7 +24,7 @@ function showslides(n){
 
 }
 
-showslides(1):
+showslides(1);
 
 function plusSlides(n){
     slideshowindex += n;
