@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="top">
+  <a class="logo" href="#kreu">Pushim.al</a>
+  <span class="badge" id="devbadge"></span>
+  <nav>
+    <a href="#kreu" data-p="kreu">Kreu</a>
+    <a href="#detaje" data-p="detaje">Detajet</a>
+    <a href="#rezervo" data-p="rezervo">Rezervo</a>
+  </nav>
+</header>
+
+<section class="page" id="p-kreu">
+  <div class="hero"><div class="wrap">
+    <h1>Gjej vendin ku do të flesh mirë.</h1>
+    <p>Hotele dhe apartamente në Shqipëri e Kosovë, me foto dhe vlerësime nga mysafirët.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="search">
+      <div><label for="q">Qyteti</label><select id="q"><option value="">Të gjitha</option></select></div>
+      <div><label for="ci">Mbërritja</label><input type="date" id="ci"></div>
+      <div><label for="co">Nisja</label><input type="date" id="co"></div>
+      <button class="btn" id="go">Kërko</button>
+    </div>
+    <div class="grid" id="list"></div>
+  </div>
+</section>
+
+<section class="page" id="p-detaje"><div class="wrap" id="det"></div></section>
+
+<section class="page" id="p-rezervo"><div class="wrap" id="rez"></div></section>
+
+<div class="tabbar">
+  <a href="#kreu" data-p="kreu">Kreu</a>
+  <a href="#detaje" data-p="detaje">Detajet</a>
+  <a href="#rezervo" data-p="rezervo">Rezervo</a>
+</div>
+    <script src="js/main.js"></script>
+</body>
+</html>
